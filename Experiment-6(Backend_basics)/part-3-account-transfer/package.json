@@ -1,0 +1,9 @@
+{
+  "name": "part-3-account-transfer",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongoose": "^7.6.1"
+  }
+}

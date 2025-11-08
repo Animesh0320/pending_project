@@ -1,0 +1,13 @@
+.container {
+  padding: 30px;
+  text-align: center;
+  border: 2px solid black;
+  margin: 30px auto;
+  max-width: 900px;
+}
+
+.product-list {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 30px;
+}

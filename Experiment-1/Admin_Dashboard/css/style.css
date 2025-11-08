@@ -1,0 +1,84 @@
+/* Light Theme Default */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #efefef;
+  color: #000;
+}
+
+/* Grid Layout */
+.dashboard {
+  display: grid;
+  grid-template-rows: 60px auto 40px;
+  grid-template-columns: 220px auto;
+  height: 100vh;
+}
+
+/* HEADER */
+.header {
+  grid-column: span 2;
+  background: #3ea34c;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 15px;
+}
+
+/* SIDEBAR */
+.sidebar {
+  background: #dddddd;
+  padding: 15px;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: #204090;
+  display: block;
+  margin-bottom: 8px;
+}
+
+/* MAIN CONTENT */
+.main {
+  background: #ffffff;
+  padding: 20px;
+}
+
+/* FOOTER */
+.footer {
+  grid-column: span 2;
+  background: #3ea34c;
+  color: #fff;
+  text-align: center;
+  padding-top: 10px;
+}
+
+/* THEME SWITCH (Dark Mode) */
+body.dark-mode {
+  background: #111;
+  color: #fff;
+}
+
+body.dark-mode .header,
+body.dark-mode .footer {
+  background: #222;
+}
+
+body.dark-mode .sidebar {
+  background: #333;
+}
+
+body.dark-mode .main {
+  background: #111;
+}
+
+/* Responsive Layout */
+@media (max-width: 700px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+    grid-template-rows: 60px auto auto 40px;
+  }
+  .sidebar {
+    grid-column: span 2;
+  }
+}

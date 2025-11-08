@@ -1,0 +1,53 @@
+.container {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 25px;
+  border: 2px solid black;
+  border-radius: 6px;
+  background: white;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.search-box {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 20px;
+}
+
+.add-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.add-section input {
+  padding: 6px;
+  flex: 1;
+}
+
+.add-section button {
+  padding: 8px 14px;
+}
+
+.book-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.book-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #ddd;
+  padding: 10px 14px;
+  border-radius: 6px;
+  background: #fafafa;
+}
+
+.book-item button {
+  padding: 6px 10px;
+}

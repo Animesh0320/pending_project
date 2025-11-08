@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Student Registration — Part 1</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Student Registration Form</h1>
+
+    <form>
+      <!-- Name -->
+      <label>Name:</label>
+      <input type="text" name="name" placeholder="Enter your name" required minlength="2">
+
+      <!-- Email -->
+      <label>Email:</label>
+      <input type="email" name="email" placeholder="Enter your email" required>
+
+      <!-- Age -->
+      <label>Age:</label>
+      <input type="number" name="age" placeholder="Enter your age" required min="16" max="120">
+
+      <button type="submit">Register</button>
+      <button type="reset">Reset</button>
+    </form>
+  </main>
+</body>
+</html>

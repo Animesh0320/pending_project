@@ -1,0 +1,9 @@
+{
+  "name": "part-2-jwt-banking",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
